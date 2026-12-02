@@ -1,6 +1,6 @@
 {
- "version": "2.1.0",
- "generated": "2026-11-23",
+ "version": "2.1.1",
+ "generated": "2026-12-02",
  "exam": "CCAR-P",
  "minutes": 120,
  "versions": {
@@ -4234,7 +4234,7 @@
    "answer": [
     1
    ],
-   "explanation": "A model migration is a change like any other: run your own evals, fix regressions (including prompt workarounds that no longer fit), and roll out in stages with monitoring (B). Public benchmarks (A) don't measure this client's prompts and cases. Model-rewritten prompts without evals (C) skip the gate that catches regressions. Retired models stop serving requests, and aliases move to newer versions (D).",
+   "explanation": "A model migration is a change like any other: run your own evals, fix regressions (including prompt workarounds that no longer fit), and roll out in stages with monitoring (B). Public benchmarks (A) don't measure this client's prompts and cases. Model-rewritten prompts without evals (C) skip the gate that catches regressions. Retired models stop serving requests, and an alias doesn't keep a retired model available (D).",
    "select": 1
   },
   {
